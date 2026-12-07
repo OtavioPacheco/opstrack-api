@@ -1,6 +1,6 @@
 # OPSTRACK-API
 
-![CI](https://github.com/USUARIO/REPOSITORIO/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/OtavioPacheco/opstrack-api/actions/workflows/ci.yml/badge.svg)
 
 Este projeto tem como objetivo realizar testes de integração em um
 fluxo de Integração Contínua e Entrega Contínua (CI/CD).
