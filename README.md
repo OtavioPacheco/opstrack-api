@@ -107,3 +107,6 @@ commit outra vez.
 - `.flake8`: define as regras de verificação do código.
 - `.pre-commit-config.yaml`: configura a execução do Flake8 antes dos commits.
 - `requirements-dev.txt`: lista as ferramentas de desenvolvimento.
+
+
+#teste de pull request
