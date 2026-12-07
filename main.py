@@ -33,6 +33,8 @@ def equipe():
     return [{"emailProfissional": "t@indaiatuba.sp.gov.br", "nome": "Paulo"},
             {"emailProfissional": "a@indaiatuba.sp.gov.br", "nome": "Ana"}]
 
+def teste():
+    return 10
 
 if __name__ == "__main__":
     app.run(debug=True)
